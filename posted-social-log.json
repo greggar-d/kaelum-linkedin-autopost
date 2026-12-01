@@ -3652,5 +3652,32 @@
     "id": "18122749322104581",
     "status": "posted",
     "at": "2026-12-01T04:18:39.835Z"
+  },
+  {
+    "platform": "bluesky",
+    "slot": 3,
+    "day": 42,
+    "image": "images/kaelum/kaelum-purple-cow/kaelum_purple_cow (26).png",
+    "status": "failed",
+    "error": "bluesky: image images/kaelum/kaelum-purple-cow/kaelum_purple_cow (26).png is 2218325 bytes, over the 2000000 byte limit. A compressed copy is needed for Bluesky.",
+    "at": "2026-12-01T07:31:26.398Z"
+  },
+  {
+    "platform": "x",
+    "slot": 3,
+    "day": 42,
+    "image": "images/kaelum/kaelum-purple-cow/kaelum_purple_cow (26).png",
+    "id": "https://x.com/kaelumtechno/status/2127666873261060272",
+    "status": "posted",
+    "at": "2026-12-01T07:31:27.760Z"
+  },
+  {
+    "platform": "threads",
+    "slot": 3,
+    "day": 42,
+    "image": "images/kaelum/kaelum-purple-cow/kaelum_purple_cow (26).png",
+    "id": "18649298278043129",
+    "status": "posted",
+    "at": "2026-12-01T07:31:37.943Z"
   }
 ]
