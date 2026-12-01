@@ -1978,5 +1978,14 @@
     "postId": "urn:li:share:7533485115021275136",
     "status": "posted",
     "at": "2026-12-01T11:00:17.084Z"
+  },
+  {
+    "destination": "kaelum",
+    "slot": 2,
+    "day": 1,
+    "image": "images/kaelum/kaelum-purple-cow/kaelum_purple_cow (1).png",
+    "postId": "urn:li:share:7533515313988935680",
+    "status": "posted",
+    "at": "2026-12-01T13:00:17.111Z"
   }
 ]
