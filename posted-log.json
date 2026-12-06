@@ -2203,5 +2203,14 @@
     "postId": "urn:li:share:7535152896292614144",
     "status": "posted",
     "at": "2026-12-06T01:27:27.074Z"
+  },
+  {
+    "destination": "personal",
+    "slot": 1,
+    "day": 6,
+    "image": "images/personal/kaelum-facts/kaelum-facts27.png",
+    "postId": "urn:li:share:7535251738556071936",
+    "status": "posted",
+    "at": "2026-12-06T08:00:13.063Z"
   }
 ]
