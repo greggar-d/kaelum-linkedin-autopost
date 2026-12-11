@@ -140,10 +140,24 @@ function readLog() {
   if (!fs.existsSync(SOCIAL_LOG)) return [];
   try { return JSON.parse(fs.readFileSync(SOCIAL_LOG, "utf8")); } catch (_) { return []; }
 }
+// Only a log entry from the current campaign counts as "already posted".
+// An entry counts when the UTC date it was posted on is the date its day
+// number falls on under the current START_DATE. Entries left over from an
+// earlier run (before START_DATE was reset) are ignored, so a restart can
+// never silently skip posts again. Entries without a timestamp still count.
+function inCurrentCampaign(e) {
+  const startDate = (process.env.START_DATE || "").trim();
+  const start = Date.parse(startDate + "T00:00:00Z");
+  if (!startDate || isNaN(start) || !e.at) return true;
+  const at = Date.parse(e.at);
+  if (isNaN(at)) return true;
+  return Math.floor((at - start) / 86400000) + 1 === Number(e.day);
+}
 function alreadyPosted(platform, slot, day) {
   return readLog().some((e) =>
     e.platform === platform && Number(e.slot) === slot &&
-    Number(e.day) === day && e.status === "posted");
+    Number(e.day) === day && e.status === "posted" &&
+    inCurrentCampaign(e));
 }
 function appendLog(entry) {
   const arr = readLog();
