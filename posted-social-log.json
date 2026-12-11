@@ -286,5 +286,23 @@
     "id": "18197160331424330",
     "status": "posted",
     "at": "2026-12-11T08:20:41.205Z"
+  },
+  {
+    "platform": "bluesky",
+    "slot": 2,
+    "day": 11,
+    "image": "images/kaelum/kaelum-banks-engagement/bank_blocked_agents (1).png",
+    "id": "at://did:plc:madnjvghjjdex6z7qdb3m2cg/app.bsky.feed.post/3n4fkie6eut2a",
+    "status": "posted",
+    "at": "2026-12-11T14:00:17.227Z"
+  },
+  {
+    "platform": "x",
+    "slot": 2,
+    "day": 11,
+    "image": "images/kaelum/kaelum-banks-engagement/bank_blocked_agents (1).png",
+    "id": "https://x.com/kaelumtechno/status/2131388607608791410",
+    "status": "posted",
+    "at": "2026-12-11T14:00:18.315Z"
   }
 ]
