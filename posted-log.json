@@ -295,5 +295,14 @@
     "postId": "urn:li:share:7537325193434923008",
     "status": "posted",
     "at": "2026-12-12T01:19:23.062Z"
+  },
+  {
+    "destination": "kaelum",
+    "slot": 1,
+    "day": 12,
+    "image": "images/kaelum/kaelum-yeah-i-said-it/kaelum-yeah-said-it9.png",
+    "postId": "urn:li:share:7537364156904275968",
+    "status": "posted",
+    "at": "2026-12-12T03:54:12.744Z"
   }
 ]
