@@ -511,5 +511,32 @@
     "status": "failed",
     "error": "threads createContainer failed: 500 {\"error\":{\"code\":1,\"message\":\"An unknown error occurred\",\"error_subcode\":99}}",
     "at": "2026-12-14T04:42:34.877Z"
+  },
+  {
+    "platform": "bluesky",
+    "slot": 3,
+    "day": 14,
+    "image": "images/kaelum/kaelum-waitlist/kaelum_waitlist (2).png",
+    "id": "at://did:plc:madnjvghjjdex6z7qdb3m2cg/app.bsky.feed.post/3n4me6kny2c2s",
+    "status": "posted",
+    "at": "2026-12-14T06:56:04.231Z"
+  },
+  {
+    "platform": "x",
+    "slot": 3,
+    "day": 14,
+    "image": "images/kaelum/kaelum-waitlist/kaelum_waitlist (2).png",
+    "id": "https://x.com/kaelumtechno/status/2132369013011611932",
+    "status": "posted",
+    "at": "2026-12-14T06:56:05.114Z"
+  },
+  {
+    "platform": "threads",
+    "slot": 3,
+    "day": 14,
+    "image": "images/kaelum/kaelum-waitlist/kaelum_waitlist (2).png",
+    "id": "18122155711804322",
+    "status": "posted",
+    "at": "2026-12-14T06:56:16.655Z"
   }
 ]
