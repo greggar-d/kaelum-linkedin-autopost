@@ -790,5 +790,32 @@
     "id": "18085843532723411",
     "status": "posted",
     "at": "2026-12-17T14:00:26.598Z"
+  },
+  {
+    "platform": "bluesky",
+    "slot": 3,
+    "day": 17,
+    "image": "images/kaelum/kaelum-banks-engagement/bank_blocked_agents (2).png",
+    "id": "at://did:plc:madnjvghjjdex6z7qdb3m2cg/app.bsky.feed.post/3n4uxdpr4wa2s",
+    "status": "posted",
+    "at": "2026-12-17T17:00:16.319Z"
+  },
+  {
+    "platform": "x",
+    "slot": 3,
+    "day": 17,
+    "image": "images/kaelum/kaelum-banks-engagement/bank_blocked_agents (2).png",
+    "id": "https://x.com/kaelumtechno/status/2133608229041275114",
+    "status": "posted",
+    "at": "2026-12-17T17:00:17.246Z"
+  },
+  {
+    "platform": "threads",
+    "slot": 3,
+    "day": 17,
+    "image": "images/kaelum/kaelum-banks-engagement/bank_blocked_agents (2).png",
+    "id": "18120634943150205",
+    "status": "posted",
+    "at": "2026-12-17T17:00:28.386Z"
   }
 ]
