@@ -844,5 +844,32 @@
     "id": "18108094013398529",
     "status": "posted",
     "at": "2026-12-18T08:00:41.887Z"
+  },
+  {
+    "platform": "bluesky",
+    "slot": 2,
+    "day": 18,
+    "image": "images/kaelum/kaelum-facts/kaelum-facts15.png",
+    "id": "at://did:plc:madnjvghjjdex6z7qdb3m2cg/app.bsky.feed.post/3n4x5qvttkg2x",
+    "status": "posted",
+    "at": "2026-12-18T14:00:21.130Z"
+  },
+  {
+    "platform": "x",
+    "slot": 2,
+    "day": 18,
+    "image": "images/kaelum/kaelum-facts/kaelum-facts15.png",
+    "id": "https://x.com/kaelumtechno/status/2133925338262766042",
+    "status": "posted",
+    "at": "2026-12-18T14:00:21.931Z"
+  },
+  {
+    "platform": "threads",
+    "slot": 2,
+    "day": 18,
+    "image": "images/kaelum/kaelum-facts/kaelum-facts15.png",
+    "id": "18135989455873491",
+    "status": "posted",
+    "at": "2026-12-18T14:00:36.944Z"
   }
 ]
