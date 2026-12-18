@@ -429,13 +429,13 @@
     }
   },
   "40": {
-    "headline": "KAELUM 1.2% transaction participation reward, TPR.",
+    "headline": "KAELUM transaction participation reward, TPR.",
     "v1": {
-      "caption": "1.2% of every transaction value is automatically allocated to the Kaelum Performance Reserve, distributed quarterly in KAE to genuine ecosystem participants, governed by K.A.T.E. throughout. Structural, automatic, and shared, not a discretionary bonus.",
+      "caption": "A share of every transaction value is automatically allocated to the Kaelum Performance Reserve, distributed quarterly in KAE to genuine ecosystem participants, governed by K.A.T.E. throughout. Structural, automatic, and shared, not a discretionary bonus.",
       "hashtags": "#kaelum #ai #tpr #kpr #commercecurrency"
     },
     "v2": {
-      "caption": "Every transaction automatically contributes 1.2% to the Kaelum Performance Reserve, distributed quarterly, governed by K.A.T.E. TPR is structural and automatic, value genuinely shared, not a discretionary reward decided case by case.",
+      "caption": "Every transaction automatically contributes a share to the Kaelum Performance Reserve, distributed quarterly, governed by K.A.T.E. TPR is structural and automatic, value genuinely shared, not a discretionary reward decided case by case.",
       "hashtags": "#kaelum #ai #tpr #commercecurrency #kpr"
     }
   },
@@ -508,7 +508,7 @@
   "48": {
     "headline": "KAELUM Reserve Framework (KPR).",
     "v1": {
-      "caption": "The Kaelum Performance Reserve, funded by 1.2% TPR on every transaction, distributes value quarterly to genuine ecosystem participants, governed entirely by K.A.T.E. A reserve framework built around shared value, not platform accumulation.",
+      "caption": "The Kaelum Performance Reserve, funded by a share of every transaction, distributes value quarterly to genuine ecosystem participants, governed entirely by K.A.T.E. A reserve framework built around shared value, not platform accumulation.",
       "hashtags": "#kaelum #ai #kpr #tpr #commercecurrency"
     },
     "v2": {
