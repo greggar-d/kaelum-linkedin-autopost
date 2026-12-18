@@ -24,11 +24,11 @@
   "3": {
     "quote": "Buy at £0.20. Spend at £0.20. Save minimum 6%. Repeat.",
     "v1": {
-      "caption": "There is no hidden markup, no surge pricing, no special rate for whales. KAE is bought at a fixed £0.20 and spent at the same fixed £0.20, and every time you spend it at a participating merchant you save 6% or more on the transaction. That is the entire mechanic. No loyalty tier to climb, no points expiring before you can use them. It sounds almost too simple for a financial product, and that is rather the point. K.A.T.E. governs the whole loop so the simplicity stays honest at scale. Buy, spend, save, repeat, with an Ai engine making sure the rules never quietly change underneath you.",
+      "caption": "There is no hidden markup, no surge pricing, no special rate for whales. KAE is bought at a fixed £0.20 and spent at the same fixed £0.20, and when you spend it at a participating merchant that offers a discount you save 6% or more on the transaction. That is the entire mechanic. No loyalty tier to climb, no points expiring before you can use them. It sounds almost too simple for a financial product, and that is rather the point. K.A.T.E. governs the whole loop so the simplicity stays honest at scale. Buy, spend, save, repeat, with an Ai engine making sure the rules never quietly change underneath you.",
       "hashtags": "#kaelum #kae #commercecurrency #ai #savings"
     },
     "v2": {
-      "caption": "£0.20 in. £0.20 out. 6% or more saved every time you spend it with a participating merchant. We say this often because it genuinely is the whole model, and most people expect a financial product to be more complicated before they trust it. That simplicity is deliberate. K.A.T.E. governs every transaction so the fixed price holds and the discount is guaranteed, not promotional. No crypto-style volatility, no fine print discount tiers. Just a commerce currency that does exactly what it says, every time you use it.",
+      "caption": "£0.20 in. £0.20 out. 6% or more saved when a participating merchant gives you its discount. We say this often because it genuinely is the whole model, and most people expect a financial product to be more complicated before they trust it. That simplicity is deliberate. K.A.T.E. governs every transaction so the fixed price holds and the discount is guaranteed, not promotional. No crypto-style volatility, no fine print discount tiers. Just a commerce currency that does exactly what it says, every time you use it.",
       "hashtags": "#kaelum #kae #savings #ai #commercecurrency"
     }
   },
@@ -277,11 +277,11 @@
   "26": {
     "quote": "Your money already lost value online. KAELUM gives it back.",
     "v1": {
-      "caption": "Every card transaction online quietly loses value to interchange fees, currency conversion margins and processing costs that compound across a year of spending without most people ever totalling them up. KAELUM was built to give some of that value back to the people actually generating it. When customers spend KAE at a participating merchant, they save 6% or more, guaranteed, every time. K.A.T.E. governs that mechanic across every transaction so the saving stays real, not promotional. Value that used to disappear into processing fees, returned to the customer instead.",
+      "caption": "Every card transaction online quietly loses value to interchange fees, currency conversion margins and processing costs that compound across a year of spending without most people ever totalling them up. KAELUM was built to give some of that value back to the people actually generating it. When customers spend KAE at a participating merchant, they can save 6% or more where the merchant offers its discount. K.A.T.E. governs that mechanic across every transaction so the saving stays real, not promotional. Value that used to disappear into processing fees, returned to the customer instead.",
       "hashtags": "#kaelum #kae #savings #ai #commercecurrency"
     },
     "v2": {
-      "caption": "Online spending leaks value constantly, interchange fees, conversion margins, processing costs, all quietly eating into what a customer's money was actually worth. KAELUM was built to stop that leak and hand the value back. A guaranteed 6% or more saving every time KAE is spent with a participating merchant, governed continuously by K.A.T.E. so it never becomes a teaser rate that quietly disappears. Real money, returned to the people spending it.",
+      "caption": "Online spending leaks value constantly, interchange fees, conversion margins, processing costs, all quietly eating into what a customer's money was actually worth. KAELUM was built to stop that leak and hand the value back. A 6% or more saving when KAE is spent with a participating merchant that offers it, governed continuously by K.A.T.E. so it never becomes a teaser rate that quietly disappears. Real money, returned to the people spending it.",
       "hashtags": "#kaelum #savings #kae #ai #fintech"
     }
   },
@@ -651,22 +651,22 @@
   "60": {
     "quote": "Stop paying for the privilege of being paid.",
     "v1": {
-      "caption": "Merchants routinely pay processing fees just for the privilege of receiving money that is already theirs, a quiet tax on the simple act of getting paid. KAELUM was built to reduce that burden through transparent, reasonable redemption fees instead of compounding processing costs. Governed by K.A.T.E., merchant redemption runs at 4.5% on gross value with clear minimums and maximums, not a maze of hidden processing charges. Getting paid should not feel like a toll.",
+      "caption": "Merchants routinely pay processing fees just for the privilege of receiving money that is already theirs, a quiet tax on the simple act of getting paid. KAELUM was built to reduce that burden through transparent, reasonable redemption fees instead of compounding processing costs. Governed by K.A.T.E., standard merchant cash-out is free, with clear minimums and maximums, not a maze of hidden processing charges. Getting paid should not feel like a toll.",
       "hashtags": "#kaelum #ai #merchants #redemption #fintech"
     },
     "v2": {
-      "caption": "Being charged just to receive your own revenue is one of those quiet costs of doing business that everyone accepts and almost no one questions. KAELUM was built to question it. Governed by K.A.T.E., our 4.5% redemption fee structure is transparent and clearly bounded, not buried in processing layers merchants cannot fully see. Getting paid should not come with a hidden privilege tax.",
+      "caption": "Being charged just to receive your own revenue is one of those quiet costs of doing business that everyone accepts and almost no one questions. KAELUM was built to question it. Governed by K.A.T.E., our standard cash-out is free and clearly bounded, not buried in processing layers merchants cannot fully see. Getting paid should not come with a hidden privilege tax.",
       "hashtags": "#kaelum #ai #merchants #fintech #transparency"
     }
   },
   "61": {
     "quote": "Every transaction funds the people using it. Same flow.",
     "v1": {
-      "caption": "Value generated by an ecosystem should circulate back to the people actually generating it, not siphon off to operators sitting outside the loop. KAELUM was built around exactly that circulation, every transaction funding the participants who keep the ecosystem moving. TPR, the Transaction Participation Reward, allocates 1.2% of every transaction value into the Kaelum Performance Reserve, distributed quarterly back to participants, governed by K.A.T.E. throughout. Same flow, genuinely shared.",
+      "caption": "Value generated by an ecosystem should circulate back to the people actually generating it, not siphon off to operators sitting outside the loop. KAELUM was built around exactly that circulation, every transaction funding the participants who keep the ecosystem moving. TPR, the Transaction Participation Reward, allocates a share of every transaction value into the Kaelum Performance Reserve, distributed quarterly back to participants, governed by K.A.T.E. throughout. Same flow, genuinely shared.",
       "hashtags": "#kaelum #ai #tpr #commercecurrency #kae"
     },
     "v2": {
-      "caption": "An ecosystem that extracts value without returning it to participants is not really an ecosystem, it is a fee structure wearing different language. KAELUM was built to keep value flowing back to the people using it. TPR allocates 1.2% of every transaction into the Kaelum Performance Reserve, distributed quarterly, governed by K.A.T.E. Funding the people using it, by design, every single transaction.",
+      "caption": "An ecosystem that extracts value without returning it to participants is not really an ecosystem, it is a fee structure wearing different language. KAELUM was built to keep value flowing back to the people using it. TPR allocates a share of every transaction into the Kaelum Performance Reserve, distributed quarterly, governed by K.A.T.E. Funding the people using it, by design, every single transaction.",
       "hashtags": "#kaelum #ai #tpr #kae #commercecurrency"
     }
   },
@@ -871,11 +871,11 @@
   "80": {
     "quote": "Quarterly rewards are not a marketing budget. They're structural payout.",
     "v1": {
-      "caption": "Quarterly TPR distributions are not a marketing campaign designed to drive short-term engagement spikes, they are structural payouts built into how the ecosystem shares value with genuine participants. Governed by K.A.T.E., 1.2% of every transaction value funds the Kaelum Performance Reserve, distributed quarterly without exception.",
+      "caption": "Quarterly TPR distributions are not a marketing campaign designed to drive short-term engagement spikes, they are structural payouts built into how the ecosystem shares value with genuine participants. Governed by K.A.T.E., a share of every transaction value funds the Kaelum Performance Reserve, distributed quarterly without exception.",
       "hashtags": "#kaelum #tpr #ai #commercecurrency #kae"
     },
     "v2": {
-      "caption": "Marketing budgets get cut when conditions change. Structural payouts do not. TPR is the latter, 1.2% of every transaction allocated to the Kaelum Performance Reserve and distributed quarterly, governed by K.A.T.E. as a permanent ecosystem mechanic, not a promotional spend.",
+      "caption": "Marketing budgets get cut when conditions change. Structural payouts do not. TPR is the latter, a share of every transaction allocated to the Kaelum Performance Reserve and distributed quarterly, governed by K.A.T.E. as a permanent ecosystem mechanic, not a promotional spend.",
       "hashtags": "#kaelum #ai #tpr #kae #commercecurrency"
     }
   },
