@@ -628,5 +628,14 @@
     "postId": "urn:li:share:7539645710988763136",
     "status": "posted",
     "at": "2026-12-18T11:00:17.539Z"
+  },
+  {
+    "destination": "kaelum",
+    "slot": 2,
+    "day": 18,
+    "image": "images/kaelum/kaelum-facts/kaelum-facts15.png",
+    "postId": "urn:li:share:7539675920056377345",
+    "status": "posted",
+    "at": "2026-12-18T13:00:20.011Z"
   }
 ]
