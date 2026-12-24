@@ -943,5 +943,14 @@
     "postId": "urn:li:share:7541774737971003393",
     "status": "posted",
     "at": "2026-12-24T08:00:17.130Z"
+  },
+  {
+    "destination": "kaelum",
+    "slot": 1,
+    "day": 24,
+    "image": "images/kaelum/kaelum-banks-engagement/bank_blocked_agents (3).png",
+    "postId": "urn:li:share:7541820061959876608",
+    "status": "posted",
+    "at": "2026-12-24T11:00:23.285Z"
   }
 ]
