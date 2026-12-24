@@ -952,5 +952,14 @@
     "postId": "urn:li:share:7541820061959876608",
     "status": "posted",
     "at": "2026-12-24T11:00:23.285Z"
+  },
+  {
+    "destination": "kaelum",
+    "slot": 2,
+    "day": 24,
+    "image": "images/kaelum/kaelum-purple-cow/kaelum_purple_cow (15).png",
+    "postId": "urn:li:share:7541850258251644929",
+    "status": "posted",
+    "at": "2026-12-24T13:00:22.577Z"
   }
 ]
