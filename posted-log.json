@@ -1051,5 +1051,14 @@
     "postId": "urn:li:share:7542499519725244417",
     "status": "posted",
     "at": "2026-12-26T08:00:18.780Z"
+  },
+  {
+    "destination": "personal",
+    "slot": 2,
+    "day": 28,
+    "image": "images/personal/kaelum-social-quotes/kaelum-social-post (75).png",
+    "postId": "urn:li:share:7543314912509583360",
+    "status": "posted",
+    "at": "2026-12-28T14:00:23.453Z"
   }
 ]
