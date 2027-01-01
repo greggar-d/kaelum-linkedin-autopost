@@ -1978,5 +1978,32 @@
     "id": "18295469818292035",
     "status": "posted",
     "at": "2027-01-01T08:00:31.855Z"
+  },
+  {
+    "platform": "bluesky",
+    "slot": 2,
+    "day": 32,
+    "image": "images/kaelum/kaelum-social-quotes/kaelum-social-post (33).png",
+    "id": "at://did:plc:madnjvghjjdex6z7qdb3m2cg/app.bsky.feed.post/3n62ebod7s22m",
+    "status": "posted",
+    "at": "2027-01-01T14:00:16.671Z"
+  },
+  {
+    "platform": "x",
+    "slot": 2,
+    "day": 32,
+    "image": "images/kaelum/kaelum-social-quotes/kaelum-social-post (33).png",
+    "id": "https://x.com/kaelumtechno/status/2138998750051737745",
+    "status": "posted",
+    "at": "2027-01-01T14:00:17.621Z"
+  },
+  {
+    "platform": "threads",
+    "slot": 2,
+    "day": 32,
+    "image": "images/kaelum/kaelum-social-quotes/kaelum-social-post (33).png",
+    "status": "failed",
+    "error": "threads createContainer failed: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 02:15:53 PST. The current time is Friday, 01-Jan-27 06:00:17 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AI-1wh7oKZd8knAUA6kxe5Z\"}}",
+    "at": "2027-01-01T14:00:17.788Z"
   }
 ]
