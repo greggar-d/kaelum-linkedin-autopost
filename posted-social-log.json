@@ -2041,5 +2041,14 @@
     "status": "failed",
     "error": "threads createContainer failed: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 02:15:53 PST. The current time is Friday, 01-Jan-27 13:03:55 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AIXLRnTXmGhnp5avB2bXr1x\"}}",
     "at": "2027-01-01T21:03:56.023Z"
+  },
+  {
+    "platform": "threads",
+    "slot": 3,
+    "day": 32,
+    "image": "images/kaelum/kaelum-purple-cow/kaelum_purple_cow (20).png",
+    "status": "failed",
+    "error": "threads createContainer failed: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 02:15:53 PST. The current time is Friday, 01-Jan-27 14:33:31 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ArcvhyX51hKMkoSdkz70rDR\"}}",
+    "at": "2027-01-01T22:33:31.090Z"
   }
 ]
