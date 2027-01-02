@@ -1321,5 +1321,14 @@
     "postId": "urn:li:share:7544893123492040705",
     "status": "posted",
     "at": "2027-01-01T22:31:38.186Z"
+  },
+  {
+    "destination": "kaelum",
+    "slot": 3,
+    "day": 33,
+    "image": "images/kaelum/kaelum-waitlist/kaelum_waitlist (5).png",
+    "postId": "urn:li:share:7544931205318639616",
+    "status": "posted",
+    "at": "2027-01-02T01:02:57.594Z"
   }
 ]
